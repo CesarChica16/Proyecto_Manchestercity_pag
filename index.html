@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manchester City</title>
+    <link rel="icon" href="media/logo_manchester_city.svg" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+</head>
+
+<body>
+
+<!--  header -->
+
+<header class="header">
+  <div class="header__barra">
+    <a class="marca" href="index.html">
+      <img src="media/logo_manchester_city.svg" alt="#">
+      <div>
+        <span class="marca__nombre">Manchester City</span>
+        <span class="marca__sub">Portal oficial</span>
+      </div>
+    </a>
+  </div>
+
+  <nav>
+        <ul class="nav">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="titulos.html">Títulos</a></li>
+        <li><a href="jugadores.html">Jugadores</a></li>
+        <li><a href="crear-cuenta.html">Crear Cuenta</a></li>
+      </ul>
+
+      <a class="header__burger" href="#popup-menu"><i class="ri-menu-line"></i></a>
+
+    <div id="popup-menu hidden">
+      <a  class="close-popup" href="#"><i class="ri-close-line"></i></a>
+      <ul class="menu-popup nav">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="titulos.html">Títulos</a></li>
+        <li><a href="jugadores.html">Jugadores</a></li>
+        <li><a href="crear-cuenta.html" data-path="crear-cuenta">Crear Cuenta</a></li>
+      </ul>
+    </div>
+
+  </nav>
+</header>
+
+<main>
+
+  <!--  hero -->
+
+  <div class="pagina">
+    <div class="contenedor">
+      
+      <div class="encabezado line">
+        <div>
+          <span class="etiqueta">Temporada 2026/27</span>
+          <h1 class="titulo">Manchester City Football Club</h1>
+          <p class="lead">El Manchester City es un club de fútbol inglés con sede en Mánchester, conocido por su estilo ofensivo y su dominio reciente en Inglaterra y Europa.</p>
+        </div>
+        <div class="dato-clave"><i class="ri-building-2-line icono"></i>
+          <div>
+            <h4>Capacidad global</h4>
+            <p class="lead">814.260 Butacas</p>
+          </div>
+        </div>
+      </div> 
+
+      <!--  mapa -->
+      <section class="mapa-grid line">
+        <div class="tarjeta--amplia tarjeta mapa-wrap">
+          <div class="metrica">
+            <span class="sobretitulo">Geolocalización oficial // Manchester</span>
+            <h2 class="h-seccion">Etihad Stadium<i class="ri-map-pin-line icono"></i></h2>
+          </div>
+          <div class="mapa-embed">
+            <iframe title="Mapa de Google: Etihad Stadium, Manchester" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2374.1772124790427!2d-2.202948522814659!3d53.48316337232934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487bb10dcc950ae3%3A0x549a8dcce67a876a!2sEtihad%20Stadium!5e0!3m2!1ses!2ses!4v1796506575621!5m2!1ses!2ses" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
+
+        <div class="lateral">
+            <h3 class="mini">Competiciones 2026/27</h3>
+            <div class="filtros" id="filter-container">
+              <a class="dato-clave" data-region="premier" href="https://share.google/hUzuMEbw8IWcE6bVq" target="_blank" rel="noopener noreferrer">Premier League</a>
+              <a class="dato-clave" data-region="ucl" href="https://share.google/Y6Kuutb5pBxF9qXgn" target="_blank" rel="noopener noreferrer">Champions League</a>
+              <a class="dato-clave" data-region="facup" href="https://share.google/6yZjI0ZALStpv9Cll" target="_blank" rel="noopener noreferrer">FA Cup</a>
+              <a class="dato-clave" data-region="carabao" href="https://share.google/DRSq1Rrd6TCKYqUMB" target="_blank" rel="noopener noreferrer">Carabao Cup</a>
+            </div>
+            <div class="estadio-ficha">
+            <div class="cabecera-ficha">
+              <span class="sobretitulo">Estadio oficial</span>
+              <span class="icono"><i class="ri-building-2-line"></i></span>
+            </div>
+            <h3>Etihad Stadium</h3>
+            <p>Hogar de los Citizens desde 2003 en el corazón del Etihad Campus.</p>
+            <div class="metricas">
+              <div class="metrica"><small>Capacidad</small><strong class="celeste">53.400</strong></div>
+              <div class="metrica"><small>Inauguración</small><strong>2003</strong></div>
+              <div class="metrica metrica--ancha">
+                <div><small>Palmarés de Liga</small><strong>10 Títulos de Primera</strong></div>
+                <span class="icono"><i class="ri-trophy-line"></i></span>
+              </div>
+            </div>
+            <a class="boton" href="historia.html">Ver Detalle del Club<i class="ri-arrow-right-line"></i></a>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- equipacion -->
+
+      <section class="line">
+        <span>Edición indumentaria Pro Matrix</span>
+        <h2 class="h-seccion">Muestrario de Equipaciones Oficiales // Temporada 2026/27</h2>
+
+        <div class="kit-grid">
+          
+          <div>
+            <div class="aviso">
+              <span class="">Necesitas una cuenta para dar like a las equipaciones.</span>
+              <a href="crear-cuenta.html">Crear cuenta</a>
+            </div>
+
+            <div class="kit-barra h-seccion">
+              <div class="kit-selector">
+                <button type="button" aria-pressed="true">Local</button>
+                <button type="button" aria-pressed="false">Visitante</button>
+                <button type="button" aria-pressed="false">Tercera</button>
+              </div>
+              <button class="btn-like"><i class="ri-heart-line celeste"></i>4800</button>
+            </div>
+
+            <div class="kit-escena">
+              <picture>
+                <source srcset="media/camisa_titular_frente.avif" type="image/avif">
+                <source srcset="media/camisa_titular_frente.webp" type="image/webp">
+                <img src="media/camisa_titular_frente.jpg" alt="">
+              </picture>
+            </div>
+            <div class="kit-control">
+                  <button type="button"><i class="ri-arrow-left-s-line"></i></button>
+                  <div class="puntos"><span class="activo"></span><span></span><span></span></div>
+                  <span class="kit-contador">1 / 3</span>
+                  <button type="button"><i class="ri-arrow-right-s-line"></i></button>
+                </div>
+            
+          </div>
+
+          <div class="tarjeta tarjeta--amplia kit-detalle">
+            <div>
+              <span class="sobretitulo" id="kit-eyebrow">Indumentaria de combate · Local</span>
+              <h3 id="kit-title">Manchester City 2026/27 Home Kit</h3>
+              <p id="kit-description">Diseño en el emblemático azul cielo celestial (Sky Blue) que rinde tributo a la historia y dinastía moderna de los Citizens en el Etihad Stadium, combinado con ribetes blancos y detalles monocromáticos de alta tecnología.</p>
+            </div>
+            <ul class="specs">
+              <li><i class="ri-verified-badge-line icono"></i><div><small>Tecnología de tejido</small><strong>Puma ULTRAWEAVE Pro Matrix</strong></div></li>
+              <li><i class="ri-recycle-fill icono"></i><div><small>Composición textil</small><strong>Tejido Jacquard 100% Poliéster Reciclado DryCELL</strong></div></li>
+              <li><i class="ri-shield-line icono"></i><div><small>Escudo y aplicación</small><strong>Detalles termotransferidos ultraligeros y escudo sellado 3D</strong></div></li>
+              <li><i class="ri-palette-line icono"></i><div><small>Paleta cromática oficial</small><strong>Azul Cielo (Sky Blue) / Blanco Níveo / Azul Marino</strong></div></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== aficion coment ====== -->
+       
+      <section class="line tarjeta--amplia">
+        <span>Afición digital // Moderación en directo</span>
+        <h2 class="h-seccion h-seccion--sep">Comentarios y Debates en Vivo de la Afición</h2>
+
+        <div class="nuevo-comentario">
+          <div class="autor">
+            <div class="avatar"><i class="ri-user-line"></i></div>
+            <div>
+              <div class="autor__nombre"><span>Invitado</span></div>
+              <small>Crea una cuenta para publicar</small>
+            </div>
+          </div>
+          <label class="sr-only" for="comment-input">Tu comentario</label>
+          <textarea maxlength="280" rows="3" placeholder="Escribe tu opinión sobre el partido, táctica o equipaciones..."></textarea>
+          <div class="aviso hidden" role="status">
+            <span>Necesitas una cuenta para publicar comentarios.</span>
+            <a href="crear-cuenta.html">Crear cuenta</a>
+          </div>
+          <div class="comentario-pie">
+            <small>0 / 280 caracteres</small>
+            <div class="acciones">
+              <button class="boton boton--chico" type="button"><i class="ri-send-plane-2-line"></i>Publicar comentario</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="muro">
+          <article class="comentario">
+            <div>
+              <div class="autor">
+                <div class="avatar">TF</div>
+                <div>
+                  <div class="autor__nombre"><span>@tactics_fan</span></div>
+                  <small>Hace 12 min</small>
+                </div>
+              </div>
+              <p>«El bloque defensivo en 4-4-2 escalonado fue clave para neutralizar las transiciones en el derbi. La cobertura de los carrileros con la nueva elástica local lució impecable.»</p>
+            </div>
+            <div class="comentario__pie">
+              <button class="btn-voto" type="button" data-votos="42" aria-pressed="false"><i class="ri-thumb-up-line"></i>42 votos</button>
+            </div>
+          </article>
+
+          <article class="comentario">
+            <div>
+              <div class="autor">
+                <div class="avatar">LD</div>
+                <div>
+                  <div class="autor__nombre"><span>@london_derby</span></div>
+                  <small>Hace 28 min</small>
+                </div>
+              </div>
+              <p>«El ambiente en las gradas fue espectacular. Mención especial al aforo completo y la rapidez de acceso al estadio con el nuevo sistema de molinetes digitales.»</p>
+            </div>
+            <div class="comentario__pie">
+              <button class="btn-voto" type="button" data-votos="42" aria-pressed="false"><i class="ri-thumb-up-line"></i>89 votos</button>
+            </div>
+          </article>
+
+          <article class="comentario">
+            <div>
+              <div class="autor">
+                <div class="avatar">MA</div>
+                <div>
+                  <div class="autor__nombre"><span>@midfield_anchor</span></div>
+                  <small>Hace 45 min</small>
+                </div>
+              </div>
+              <p>«La distribución de pases progresivos en el último tercio aumentó un 24% respecto al partido previo. El juego interior del pivote generó ventajas constantes.»</p>
+            </div>
+            <div class="comentario__pie">
+              <button class="btn-voto" type="button" data-votos="42" aria-pressed="false"><i class="ri-thumb-up-line"></i>61 votos</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+          <!-- banner publicitario -->
+      
+      <div class="sin-marco">
+        <div class="hueco-imagen">
+          <picture>
+            <source srcset="media/banner_champions.avif" type="image/avif">
+            <source srcset="media/banner_champions.webp" type="image/webp">
+            <img class="banner" src="media/banner_champions.jpg" alt="">
+          </picture>
+        </div>
+      </div>
+  </div>
+ </div>     
+</main>
+
+<!-- footer -->
+
+<footer class="pie">
+  <div class="pie__interior">
+    <div class="pie__cols">
+      <div>
+        <div class="pie__marca"><span>Manchester City</span></div>
+        <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
+        <div class="pie__redes">
+          <span><i class="ri-share-line"></i></span>
+          <span><i class="ri-global-line"></i></span>
+          <span><i class="ri-football-line"></i></span>
+        </div>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html#mapa-interactivo">Mapa Interactivo</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="titulos.html">Títulos</a></li>
+          <li><a href="jugadores.html">Jugadores</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Afición y Cuenta</h4>
+        <ul>
+          <li><a href="crear-cuenta.html">Crear Cuenta Citizen</a></li>
+          <li><a href="index.html#equipaciones">Equipaciones 2026/27</a></li>
+          <li><a href="index.html#grada-digital">Afición Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__base">
+      <div><strong>Socio Principal: Etihad Airways</strong> • Equipación Oficial: Puma</div>
+      <div>© 2026 Manchester City Portal Oficial. Todos los derechos reservados.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manchester City</title>
+    <link rel="icon" href="media/logo_manchester_city.svg" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+</head>
+
+<body>
+
+<!--  header -->
+
+<header class="header">
+  <div class="header__barra">
+    <a class="marca" href="index.html">
+      <img src="media/logo_manchester_city.svg" alt="#">
+      <div>
+        <span class="marca__nombre">Manchester City</span>
+        <span class="marca__sub">Portal oficial</span>
+      </div>
+    </a>
+
+    <ul class="nav">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html" aria-current="page">Historia</a></li>
+      <li><a href="titulos.html">Títulos</a></li>
+      <li><a href="jugadores.html">Jugadores</a></li>
+      <li><a href="crear-cuenta.html">Crear Cuenta</a></li>
+    </ul>
+
+    <button class="btn-menu" type="#"><i class="ri-menu-line"></i></button>
+  </div>
+
+  <div class="popup-menu hidden">
+    <ul aria-label="Principal (popup)">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html" aria-current="page">Historia</a></li>
+      <li><a href="titulos.html">Títulos</a></li>
+      <li><a href="jugadores.html">Jugadores</a></li>
+      <li><a href="crear-cuenta.html" data-path="crear-cuenta">Crear Cuenta</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <!--  hero -->
+
+  <div class="pagina">
+    <div class="contenedor">
+
+      <div class="encabezado line">
+        <div>
+          <span class="etiqueta">DESDE 1880 // MANCHESTER</span>
+          <h1 class="titulo">Historia del Manchester City</h1>
+          <p class="lead">De los orígenes en West Gorton al dominio del fútbol inglés y europeo. Un recorrido por las etapas que forjaron la identidad Citizen.</p>
+        </div>
+        <div class="dato-clave"><i class="ri-pen-nib-line icono"></i>
+          <div>
+            <h4>Trayectoria</h4>
+            <p class="lead">146 Años de Historia</p>
+          </div>
+        </div>
+      </div> 
+      
+      <!-- copas -->
+
+      <section class="line rejilla rejilla--2" aria-label="Etapas históricas">
+        <article class="tarjeta era">
+          <div>
+            <div class="era__cabeza">
+              <span>1880 — 1894</span><i class="ri-ancient-pavilion-line icono"></i>
+            </div>
+            <h2>Los Orígenes: St. Mark's y Ardwick</h2>
+            <p>Fundado en 1880 por miembros de la iglesia de St. Mark's en West Gorton con el objetivo de unir a la comunidad obrera a través del deporte. En 1894 adopta oficialmente el nombre de Manchester City Football Club.</p>
+          </div>
+          <div class="etiquetas"><span>Primer campo: Hyde Road</span><span>FA Cup 1904</span></div>
+        </article>
+
+        <article class="tarjeta era">
+          <div>
+            <div class="era__cabeza">
+              <span>1965 — 1976</span><i class="ri-medal-2-line icono"></i>
+            </div>
+            <h2>La Era Dorada de Mercer y Allison</h2>
+            <p>Con figuras inolvidables como Colin Bell, Francis Lee y Mike Summerbee, el City conquistó la liga de 1968, la FA Cup de 1969, la Copa de la Liga y la Recopa de Europa de 1970 en Viena.</p>
+          </div>
+          <div class="etiquetas"><span>Estadio: Maine Road</span><span>Primer título europeo</span></div>
+        </article>
+
+        <article class="tarjeta era">
+          <div>
+            <div class="era__cabeza">
+              <span>2008 — 2015</span><i class="ri-flashlight-line icono"></i>
+            </div>
+            <h2>El Despertar y el 93:20</h2>
+            <p>Ya instalado en el Etihad Stadium, el club inauguró una nueva era competitiva culminada el 13 de mayo de 2012, cuando Sergio Agüero anotó en el minuto 93:20 ante el QPR para ganar la primera Premier League.</p>
+          </div>
+          <div class="etiquetas"><span>Estadio: Etihad Stadium</span><span>Premier League 11/12 y 13/14</span></div>
+        </article>
+
+        <article class="tarjeta era">
+          <div>
+            <div class="era__cabeza">
+              <span>2016 — ACTUALIDAD</span><i class="ri-trophy-line icono"></i>
+            </div>
+            <h2>La Dinastía Guardiola y el Triplete</h2>
+            <p>Bajo la dirección de Pep Guardiola, el Manchester City alcanzó los 100 puntos en liga, logró cuatro Premier Leagues consecutivas y conquistó en 2023 el histórico Triplete con su primera UEFA Champions League en Estambul.</p>
+          </div>
+          <div class="etiquetas"><span>Récord histórico: 100 pts</span><span>Champions League 2023</span></div>
+        </article>
+        
+      </section>
+
+      <section class="tarjeta tarjeta--amplias" aria-labelledby="h-estadios">
+        <span class="sobretitulo">Hogares históricos</span>
+        <h2 class="h-seccion">De Hyde Road al Etihad Campus</h2>
+        <div class="estadios">
+
+          <div class="estadio">
+            <small>1887 — 1923</small>
+            <h3>Hyde Road</h3>
+            <p>Primer gran estadio del club en Ardwick, testigo del primer título de FA Cup en 1904.</p>
+          </div>
+          
+          <div class="estadio">
+            <small>1923 — 2003</small>
+            <h3>Maine Road</h3>
+            <p>Conocido como el «Wembley del Norte», albergó 80 años de pasión celeste y récords de asistencia.</p>
+          </div>
+
+          <div class="estadio">
+            <small>2003 — Presente</small>
+            <h3>Etihad Stadium</h3>
+            <p>Sede actual con capacidad para 53.400 espectadores y epicentro de la era moderna del club.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- banner publicitario -->
+      
+      <div class="sin-marco">
+        <div class="hueco-imagen">
+          <picture>
+            <source srcset="media/celebration banner.avif" type="image/avif">
+            <source srcset="media/celebration banner.webp" type="image/webp">
+            <img class="banner" src="media/celebration banner.jpg" alt="">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- footer -->
+
+<footer class="pie">
+  <div class="pie__interior">
+    <div class="pie__cols">
+      <div>
+        <div class="pie__marca"><span>Manchester City</span></div>
+        <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
+        <div class="pie__redes">
+          <span><i class="ri-share-line"></i></span>
+          <span><i class="ri-global-line"></i></span>
+          <span><i class="ri-football-line"></i></span>
+        </div>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html#mapa-interactivo">Mapa Interactivo</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="titulos.html">Títulos</a></li>
+          <li><a href="jugadores.html">Jugadores</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Afición y Cuenta</h4>
+        <ul>
+          <li><a href="crear-cuenta.html">Crear Cuenta Citizen</a></li>
+          <li><a href="index.html#equipaciones">Equipaciones 2026/27</a></li>
+          <li><a href="index.html#grada-digital">Afición Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__base">
+      <div><strong>Socio Principal: Etihad Airways</strong> • Equipación Oficial: Puma</div>
+      <div>© 2026 Manchester City Portal Oficial. Todos los derechos reservados.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

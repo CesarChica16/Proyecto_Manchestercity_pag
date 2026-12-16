@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manchester City</title>
+    <link rel="icon" href="media/logo_manchester_city.svg" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+</head>
+
+<body>
+
+<!--  header -->
+
+<header class="header">
+  <div class="header__barra">
+    <a class="marca" href="index.html">
+      <img src="media/logo_manchester_city.svg" alt="#" width="40" height="40">
+      <div>
+        <span class="marca__nombre">Manchester City</span>
+        <span class="marca__sub">Portal oficial</span>
+      </div>
+    </a>
+
+    <ul class="nav">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="titulos.html">Títulos</a></li>
+      <li><a href="jugadores.html">Jugadores</a></li>
+      <li><a href="crear-cuenta.html" aria-current="page">Crear Cuenta</a></li>
+    </ul>
+
+    <button class="btn-menu" type="#"><i class="ri-menu-line"></i></button>
+  </div>
+
+  <div class="popup-menu hidden">
+    <ul aria-label="Principal (popup)">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="titulos.html">Títulos</a></li>
+      <li><a href="jugadores.html">Jugadores</a></li>
+      <li><a href="crear-cuenta.html" aria-current="page" data-path="crear-cuenta">Crear Cuenta</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <!--  hero -->
+
+  <div class="pagina">
+    <div class="contenedor">
+      
+      <div class="encabezado line">
+        <div>
+          <span class="etiqueta">PORTAL CITIZEN // REGISTRO</span>
+          <h1 class="titulo">Crear Cuenta Oficial</h1>
+          <p class="lead">Regístrate gratis para dar like a las equipaciones oficiales y participar en los debates en vivo de la Grada Digital.</p>
+        </div>
+        <div class="dato-clave"><i class="ri-user-6-line icono"></i>
+          <div>
+            <h4>Membresía</h4>
+            <p class="lead">Acceso Gratuito</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="cuenta-grid">
+        <div class="tarjeta tarjeta--amplia">
+          <h4 class="celeste">DATOS DE AFICIONADO</h4>
+          <h2 class="h-seccion">Tu Perfil Citizen</h2>
+
+          <form class="formulario" novalidate>
+            <div class="campos campos--2">
+
+              <div class="campo">
+                <label for="signup-name">Nombre completo</label>
+                <input name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required>
+              </div>
+
+              <div class="campo">
+                <label for="signup-username">Nombre de usuario</label>
+                <input name="usuario" type="text" placeholder="ej. citizen_93" autocomplete="username" required>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="signup-email">Correo electrónico</label>
+              <input name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+            </div>
+
+            <div class="campos campos--2">
+              <div class="campo">
+                <label for="signup-password">Contraseña</label>
+                <input name="clave" type="password" placeholder="Mínimo 6 caracteres" minlength="6" autocomplete="new-password" required>
+              </div>
+              <div class="campo">
+                <label for="signup-kit">Equipación favorita</label>
+                <select name="equipacion">
+                  <option value="Local">Local 2026/27 (Sky Blue)</option>
+                  <option value="Visitante">Visitante 2026/27</option>
+                  <option value="Tercera">Tercera 2026/27</option>
+                </select>
+              </div>
+            </div>
+            
+            <button class="boton boton--ancho" type="submit"><span>Crear Cuenta Citizen</span><i class="ri-arrow-right-line"></i></button>
+          </form>
+
+          <div class="exito hidden" role="status" tabindex="-1">
+            <div>
+              <span><i class="ri-checkbox-circle-line icono"></i>Cuenta creada correctamente.</span>
+            </div>
+            <a href="index.html">Ir al Inicio</a>
+          </div>
+        </div>
+
+        <div class="ventajas line">
+          <div class="tarjeta tarjeta--amplia">
+            <span class="celeste">Ventajas Citizen</span>
+            <h3>¿Qué incluye tu cuenta?</h3>
+            <ul class="line">
+              <li>
+                <span class="celeste"><i class="ri-heart-line icono"></i></span>
+                <div><strong>Vota por tus equipaciones</strong><span>Da like a los uniformes Local, Visitante y Tercera desde tu cuenta.</span></div>
+              </li>
+              <li>
+                <span class="celeste"><i class="ri-discuss-line icono"></i></span>
+                <div><strong>Participa en la Aficion Digital</strong><span>Publica tus comentarios sobre partidos, táctica y plantilla en tiempo real.</span></div>
+              </li>
+              <li>
+                <span class="celeste"><i class="ri-building-2-line icono"></i></span>
+                <div><strong>Portal unificado</strong><span>Acceso directo a historia, palmarés y ficha de jugadores desde cualquier dispositivo.</span></div>
+              </li>
+            </ul>
+            <p class="nota">¿Ya tienes una cuenta? Puedes cambiar de usuario en cualquier momento volviendo a registrarte desde esta página.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- banner publicitario -->
+      
+      <div class="sin-marco">
+        <div class="hueco-imagen">
+          <picture>
+            <source srcset="media/Manchester City.avif" type="image/avif">
+            <source srcset="media/Manchester City.webp" type="image/webp">
+            <img class="banner" src="media/Manchester City.jpeg" alt="">
+          </picture>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- footer -->
+
+<footer class="pie">
+  <div class="pie__interior">
+    <div class="pie__cols">
+      <div>
+        <div class="pie__marca"><span>Manchester City</span></div>
+        <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
+        <div class="pie__redes">
+          <span><i class="ri-share-line"></i></span>
+          <span><i class="ri-global-line"></i></span>
+          <span><i class="ri-football-line"></i></span>
+        </div>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html#mapa-interactivo">Mapa Interactivo</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="titulos.html">Títulos</a></li>
+          <li><a href="jugadores.html">Jugadores</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Afición y Cuenta</h4>
+        <ul>
+          <li><a href="crear-cuenta.html">Crear Cuenta Citizen</a></li>
+          <li><a href="index.html#equipaciones">Equipaciones 2026/27</a></li>
+          <li><a href="index.html#grada-digital">Afición Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__base">
+      <div><strong>Socio Principal: Etihad Airways</strong> • Equipación Oficial: Puma</div>
+      <div>© 2026 Manchester City Portal Oficial. Todos los derechos reservados.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html> 

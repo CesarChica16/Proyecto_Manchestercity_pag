@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manchester City</title>
+    <link rel="icon" href="media/logo_manchester_city.svg" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+</head>
+
+<body>
+
+<!--  header -->
+
+<header class="header">
+  <div class="header__barra">
+    <a class="marca" href="index.html">
+      <img src="media/logo_manchester_city.svg" alt="#" width="40" height="40">
+      <div>
+        <span class="marca__nombre">Manchester City</span>
+        <span class="marca__sub">Portal oficial</span>
+      </div>
+    </a>
+
+    <ul class="nav">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="titulos.html" aria-current="page">Títulos</a></li>
+      <li><a href="jugadores.html">Jugadores</a></li>
+      <li><a href="crear-cuenta.html">Crear Cuenta</a></li>
+    </ul>
+
+    <button class="btn-menu" id="btn-popup-menu" type="#"><i class="ri-menu-line"></i></button>
+  </div>
+
+  <div class="popup-menu hidden" id="popup-nav-menu">
+    <ul aria-label="Principal (popup)">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="titulos.html" aria-current="page">Títulos</a></li>
+      <li><a href="jugadores.html">Jugadores</a></li>
+      <li><a href="crear-cuenta.html" data-path="crear-cuenta">Crear Cuenta</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <!--  hero -->
+
+  <div class="pagina">
+    <div class="contenedor">
+
+      <div class="encabezado line">
+        <div>
+          <span class="etiqueta">VITRINA OFICIAL // PALMARÉS</span>
+          <h1 class="titulo">Títulos y Trofeos del Club</h1>
+          <p class="lead">Todos los campeonatos nacionales e internacionales conquistados por el Manchester City a lo largo de su historia.</p>
+        </div>
+        <div class="dato-clave"><i class="ri-trophy-line icono"></i>
+          <div>
+            <span class="lead">Total Oficial</span>
+            <h2 class="titulo">36 Trofeos Mayores</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- trofeos -->
+
+      <section class="line rejilla rejilla--trofeos" aria-label="Trofeos">
+
+        <article class="ficha" data-cat="nacional">
+          <div class="ficha__cabeza celeste">
+            <div class="ficha__icono"><i class="ri-trophy-line icono"></i></div>
+            <span class="ficha__numero">10</span>
+          </div>
+          <div>
+            <span class="ficha__tipo">Liga Inglesa / Premier League</span>
+            <h2>Campeón de Primera División</h2>
+            <p>1936/37, 1967/68, 2011/12, 2013/14, 2017/18, 2018/19, 2020/21, 2021/22, 2022/23, 2023/24.</p>
+          </div>
+        </article>
+
+        <article class="ficha" data-cat="internacional">
+          <div class="ficha__cabeza celeste">
+            <div class="ficha__icono"><i class="ri-global-line icono"></i></div>
+            <span class="ficha__numero">1</span>
+          </div>
+          <div>
+            <span class="ficha__tipo">Europa // Máxima Competición</span>
+            <h2>UEFA Champions League</h2>
+            <p>2022/23 — Final en Estambul ante el Inter de Milán (1-0), coronando el histórico Triplete.</p>
+          </div>
+        </article>
+
+        <article class="ficha" data-cat="nacional">
+          <div class="ficha__cabeza celeste">
+            <div class="ficha__icono"><i class="ri-medal-line icono"></i></div>
+            <span class="ficha__numero">7</span>
+          </div>
+          <div>
+            <span class="ficha__tipo">Torneo más antiguo del mundo</span>
+            <h2>FA Cup</h2>
+            <p>1903/04, 1933/34, 1955/56, 1968/69, 2010/11, 2018/19, 2022/23.</p>
+          </div>
+        </article>
+
+        <article class="ficha" data-cat="nacional">
+          <div class="ficha__cabeza celeste">
+            <div class="ficha__icono"><i class="ri-medal-2-line icono"></i></div>
+            <span class="ficha__numero">8</span>
+          </div>
+          <div>
+            <span class="ficha__tipo">Copa de la Liga Inglesa</span>
+            <h2>Carabao Cup</h2>
+            <p>1969/70, 1975/76, 2013/14, 2015/16, 2017/18, 2018/19, 2019/20, 2020/21.</p>
+          </div>
+        </article>
+
+        <article class="ficha" data-cat="nacional">
+          <div class="ficha__cabeza celeste">
+            <div class="ficha__icono"><i class="ri-shield-line icono"></i></div>
+            <span class="ficha__numero">7</span>
+          </div>
+          <div>
+            <span class="ficha__tipo">Supercopa de Inglaterra</span>
+            <h2>FA Community Shield</h2>
+            <p>1937, 1968, 1972, 2012, 2018, 2019, 2024.</p>
+          </div>
+        </article>
+
+        <article class="ficha" data-cat="internacional">
+          <div class="ficha__cabeza celeste">
+            <div class="ficha__icono"><i class="ri-shield-star-line icono"></i></div>
+            <span class="ficha__numero">3</span>
+          </div>
+          <div>
+            <span class="ficha__tipo">Otros Títulos Internacionales</span>
+            <h2>Mundial, Supercopa y Recopa</h2>
+            <p>Recopa de Europa (1970), Supercopa de Europa (2023) y Copa Mundial de Clubes de la FIFA (2023).</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- banner publicitario -->
+      
+      <div class="sin-marco">
+        <div class="hueco-imagen">
+          <picture>
+            <source srcset="media/equipo.avif" type="image/avif">
+            <source srcset="media/equipo.webp" type="image/webp">
+            <img class="banner" src="media/equipo.jpg" alt="">
+          </picture>
+        </div>
+      </div>
+
+    </div> 
+  </div>
+</main>
+
+<!-- footer -->
+
+<footer class="pie">
+  <div class="pie__interior">
+    <div class="pie__cols">
+      <div>
+        <div class="pie__marca"><span>Manchester City</span></div>
+        <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
+        <div class="pie__redes">
+          <span><i class="ri-share-line"></i></span>
+          <span><i class="ri-global-line"></i></span>
+          <span><i class="ri-football-line"></i></span>
+        </div>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html#mapa-interactivo">Mapa Interactivo</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="titulos.html">Títulos</a></li>
+          <li><a href="jugadores.html">Jugadores</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Afición y Cuenta</h4>
+        <ul>
+          <li><a href="crear-cuenta.html">Crear Cuenta Citizen</a></li>
+          <li><a href="index.html#equipaciones">Equipaciones 2026/27</a></li>
+          <li><a href="index.html#grada-digital">Afición Digital</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__base">
+      <div><strong>Socio Principal: Etihad Airways</strong> • Equipación Oficial: Puma</div>
+      <div>© 2026 Manchester City Portal Oficial. Todos los derechos reservados.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
