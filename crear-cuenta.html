@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap">
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body>
@@ -27,26 +28,26 @@
         <span class="marca__sub">Portal oficial</span>
       </div>
     </a>
-    <a class="header__burger" href="#popup-menu"><i class="ri-menu-line"></i></a>
+    <button id="trigger-menu" class="header__burger" href="#popup-menu"><i class="ri-menu-line"></i></button>
   </div>
 
   <nav>
         <ul class="nav">
-        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="index.html">Inicio</a></li>
         <li><a href="historia.html">Historia</a></li>
         <li><a href="titulos.html">Títulos</a></li>
         <li><a href="jugadores.html">Jugadores</a></li>
-        <li><a href="crear-cuenta.html">Crear Cuenta</a></li>
+        <li><a href="crear-cuenta.html" aria-current="page">Crear Cuenta</a></li>
       </ul>
 
     <div id="popup-menu">
-      <a  class="close-popup" href="#"><i class="ri-close-line"></i></a>
+      <button id="close-menu" class="close-popup" href="#"><i class="ri-close-line"></i></button>
       <ul class="menu-popup">
-        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="index.html">Inicio</a></li>
         <li><a href="historia.html">Historia</a></li>
         <li><a href="titulos.html">Títulos</a></li>
         <li><a href="jugadores.html">Jugadores</a></li>
-        <li><a href="crear-cuenta.html" data-path="crear-cuenta">Crear Cuenta</a></li>
+        <li><a href="crear-cuenta.html" data-path="crear-cuenta" aria-current="page">Crear Cuenta</a></li>
       </ul>
     </div>
 
