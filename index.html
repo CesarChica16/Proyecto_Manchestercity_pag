@@ -139,58 +139,57 @@
 
       <!-- equipacion -->
 
-      <section class="line">
+      <section id="equipaciones" class="line">
         <span>Edición indumentaria Pro Matrix</span>
         <h2 class="h-seccion">Muestrario de Equipaciones Oficiales // Temporada 2026/27</h2>
 
         <div class="kit-grid">
           
           <div>
-            <div class="aviso">
+            <div class="aviso hidden" id="aviso-like" role="status">
               <span class="">Necesitas una cuenta para dar like a las equipaciones.</span>
               <a href="crear-cuenta.html">Crear cuenta</a>
             </div>
 
             <div class="kit-barra h-seccion">
               <div class="kit-selector">
-                <button type="button" aria-pressed="true">Local</button>
-                <button type="button" aria-pressed="false">Visitante</button>
-                <button type="button" aria-pressed="false">Tercera</button>
+                <button type="button" data-kit="local" aria-pressed="true">Local</button>
+                <button type="button" data-kit="alterna" aria-pressed="false">Alterna</button>
+                <button type="button" data-kit="tercera" aria-pressed="false">Tercera</button>
               </div>
-              <button class="btn-like"><i class="ri-heart-line celeste"></i></button>
+              <button class="btn-like" id="btn-like" type="button" aria-pressed="false" aria-label="Dar like a esta equipación"><i class="ri-heart-line celeste"></i></button>
             </div>
 
             <div class="kit-escena">
               <picture>
-                <source srcset="media/camisa_titular_frente.avif" type="image/avif">
-                <source srcset="media/camisa_titular_frente.webp" type="image/webp">
+                <source id="source-avif" srcset="media/camisa_titular_frente.avif" type="image/avif">
+                <source id="source-webp" srcset="media/camisa_titular_frente.webp" type="image/webp">
                 <img id="imagen-rotativa" src="media/camisa_titular_frente.jpg" alt="Imagen Rotativa">
               </picture>
             </div>
             <div class="kit-control">
-                  <button id="next" type="button"><i class="ri-arrow-left-s-line"></i></button>
+                  <button id="back" type="button" aria-label="Imagen anterior"><i class="ri-arrow-left-s-line"></i></button>
                   <div class="puntos">
                     <span class="activo"></span>
                     <span></span>
                     <span></span>
                   </div>
                   <span class="kit-contador">1 / 3</span>
-                  <button id="back" type="button"><i class="ri-arrow-right-s-line"></i></button>
+                  <button id="next" type="button" aria-label="Imagen siguiente"><i class="ri-arrow-right-s-line"></i></button>
                 </div>
-            
           </div>
 
           <div class="tarjeta tarjeta--amplia kit-detalle">
             <div>
-              <span class="sobretitulo" id="kit-eyebrow">Indumentaria de combate · Local</span>
-              <h3 id="kit-title">Manchester City 2026/27 Home Kit</h3>
-              <p id="kit-description">Diseño en el emblemático azul cielo celestial (Sky Blue) que rinde tributo a la historia y dinastía moderna de los Citizens en el Etihad Stadium, combinado con ribetes blancos y detalles monocromáticos de alta tecnología.</p>
+              <span class="sobretitulo">Indumentaria de combate</span>
+              <h3>Manchester City 2026/27 Kit</h3>
+              <p>Diseño emblemático que rinde tributo a la historia y dinastía moderna de los Citizens en el Etihad Stadium, combinado con ribetes blancos y detalles monocromáticos de alta tecnología.</p>
             </div>
             <ul class="specs">
               <li><i class="ri-verified-badge-line icono"></i><div><small>Tecnología de tejido</small><strong>Puma ULTRAWEAVE Pro Matrix</strong></div></li>
               <li><i class="ri-recycle-fill icono"></i><div><small>Composición textil</small><strong>Tejido Jacquard 100% Poliéster Reciclado DryCELL</strong></div></li>
               <li><i class="ri-shield-line icono"></i><div><small>Escudo y aplicación</small><strong>Detalles termotransferidos ultraligeros y escudo sellado 3D</strong></div></li>
-              <li><i class="ri-palette-line icono"></i><div><small>Paleta cromática oficial</small><strong>Azul Cielo (Sky Blue) / Blanco Níveo / Azul Marino</strong></div></li>
+              <li><i class="ri-palette-line icono"></i><div><small>Paleta cromática oficial</small><strong>Azul Cielo (Sky Blue) / Blanco Níveo / Azul Marino / Negro / Dorado</strong></div></li>
             </ul>
           </div>
         </div>

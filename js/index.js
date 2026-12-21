@@ -15,61 +15,102 @@ CLOSE_MENU.addEventListener('click', () => {
 
 /* ========== carrucel ========== */
 
-let imagesLocal = [
-    /* ========== local ========== */
-    'camisa_titular_frente.jpg',
-    'camisa_titular_trasera.jpg',
-    'equipo_titular_completo.jpg'
-]
+const KITS = {
+    local: {
+        imagenes: [
+            'camisa_titular_frente', 
+            'camisa_titular_trasera', 
+            'equipo_titular_completo'
+        ]},
 
-let imagesAlterna = [
-    /* ========== alterna ========== */
-    'camisa_alterna_frente.jpg',
-    'camisa_alterna_trasera.jpg',
-    'equipo_alterno_completo.jpg'
-]
+    alterna: {
+        imagenes: [
+            'camisa_alterna_frente', 
+            'camisa_alterna_trasera', 
+            'equipo_alterno_completo'
+        ]},
+        
+    tercera: {
+        imagenes: [
+            'camisa_tercera_frente', 
+            'camisa_tercera_trasera', 
+            'equipo_tercero_completo'
+        ]}
+}
 
-let imagesTercera = [
-    /* ========== tercera ========== */
-    'camisa_tercera_frente.jpg',
-    'camisa_tercera_trasera.jpg',
-    'equipo_tercero_completo.jpg'
-]
-
+let kitActual = 'local'
 let currentIndex = 0
-let animInterval
-let nextButton = document.getElementById('next')
-let backButton = document.getElementById('back')
 
-const TIMER = 2000
 const IMAGEN_ROTATIVA = document.getElementById('imagen-rotativa')
+const SOURCE_AVIF = document.getElementById('source-avif')
+const SOURCE_WEBP = document.getElementById('source-webp')
+
+const nextButton = document.getElementById('next')
+const backButton = document.getElementById('back')
+
+const BOTONES_KIT = document.querySelectorAll('.kit-selector button')
+const PUNTOS = document.querySelectorAll('.puntos span')
+const CONTADOR = document.querySelector('.kit-contador')
+
+function mostrarImagen() {
+    const kit = KITS[kitActual]
+
+    PUNTOS.forEach((punto, i) => {
+        punto.classList.toggle('activo', i === currentIndex)
+    })
+    CONTADOR.textContent = (currentIndex + 1) + ' / ' + kit.imagenes.length
+
+    IMAGEN_ROTATIVA.style.opacity = '0'
+    setTimeout(() => {
+        const nombre = kit.imagenes[currentIndex]
+        SOURCE_AVIF.srcset = 'media/' + nombre + '.avif'
+        SOURCE_WEBP.srcset = 'media/' + nombre + '.webp'
+        IMAGEN_ROTATIVA.src = 'media/' + nombre + '.jpg'
+        IMAGEN_ROTATIVA.alt = 'Equipación ' + kit.nombre + ', imagen ' + (currentIndex + 1)
+        IMAGEN_ROTATIVA.style.opacity = '1'
+    }, 0)
+}
 
 function nextImage() {
-    IMAGEN_ROTATIVA.style.opacity = '0'
-    setTimeout(() => { 
-        currentIndex++
-        if (currentIndex >= images.length) {
-            currentIndex = 0
-        }
-        IMAGEN_ROTATIVA.src = images[currentIndex]
-        IMAGEN_ROTATIVA.style.opacity = '100%'
-    }, 300)
+    currentIndex++
+    if (currentIndex >= KITS[kitActual].imagenes.length) {
+        currentIndex = 0
+    }
+    mostrarImagen()
 }
 
 function backImage() {
-    IMAGEN_ROTATIVA.style.opacity = '0'
-    setTimeout(() => { 
-        currentIndex--
-        if (currentIndex < 0) {
-            currentIndex = images.length - 1
-        }
-        IMAGEN_ROTATIVA.src = images[currentIndex]
-        IMAGEN_ROTATIVA.style.opacity = '100%'
-    }, 300)
+    currentIndex--
+    if (currentIndex < 0) {
+        currentIndex = KITS[kitActual].imagenes.length - 1
+    }
+    mostrarImagen()
 }
 
 nextButton.addEventListener('click', nextImage)
 backButton.addEventListener('click', backImage)
 
-IMAGEN_ROTATIVA.addEventListener('mouseenter', stopInterval)
-IMAGEN_ROTATIVA.addEventListener('mouseenter', startInterval)
+/* ========== botones ========== */
+
+BOTONES_KIT.forEach((boton) => {
+    boton.addEventListener('click', () => {
+        kitActual = boton.dataset.kit
+        currentIndex = 0
+
+        mostrarImagen()
+
+        BOTONES_KIT.forEach((b) => {
+            b.setAttribute('aria-pressed', b === boton)
+        })
+        
+        startInterval()
+    })
+})
+startInterval()
+
+/* ========== botonlike ========== */
+
+const BTN_LIKE = document.getElementById('btn-like')
+const AVISO_LIKE = document.getElementById('aviso-like')
+
+let likes

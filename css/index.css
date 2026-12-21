@@ -329,7 +329,6 @@ button {
   height: 45vh;
   max-width: 70%;
   min-width: 50%;
-  background: var(--bg);
   top: 0;
   right: 0;
   display: none;
@@ -587,7 +586,6 @@ h1.titulo {
   } 
 }
 
-
 /* ========== mapa ========== */
 
 .mapa-grid, .kit-grid { 
@@ -751,10 +749,12 @@ h1.titulo {
   display: flex;
   gap: var(--size-xxs); 
   padding: var(--size-xxs);
-  background: var(--bg); 
   border: var(--very-small) solid var(--borde); 
   border-radius: var(--radio);
   margin: var(--size-md) 0 0 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(.75rem);
+  -webkit-backdrop-filter: blur(.75rem);
 }
 
 .kit-selector button {
@@ -791,13 +791,15 @@ h1.titulo {
   align-items: center;
   gap: var(--size-xxs);
   padding: var(--small) var(--size-xs);
-  background: var(--card); 
   color: var(--texto);
   border: var(--very-small) solid var(--borde); 
   border-radius: var(--radio);
   font-size: var(--size-md);
   font-weight: 700;
   margin: var(--size-md) 0 0 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(.75rem);
+  -webkit-backdrop-filter: blur(.75rem);
 }
 
 .btn-like:hover { 
@@ -951,6 +953,7 @@ h1.titulo {
   display: flex; 
   flex-direction: column; 
   gap: var(--size-md); 
+  flex-wrap: wrap;
 }
 
 .kit-detalle h3 {
@@ -1327,11 +1330,13 @@ textarea:focus, input:focus, select:focus {
   border-radius: var(--radio-small); 
   padding: var(--size-md);
   box-shadow: 0 var(--size-s) var(--size-md) -0.3125rem var(--bg-hondo);
+  flex-wrap: wrap;
 }
 
 @media (min-width: 64rem) { 
   .tarjeta--amplia { 
     padding: var(--size-lg); 
+    flex-wrap: wrap;
   } 
 }
 
