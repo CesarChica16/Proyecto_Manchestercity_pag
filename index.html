@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap">
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+    <script defer src="js/index.js"></script>
 
     <!-- Primary Meta Tags -->
     <title>Manchester City - Fan Page</title>
@@ -47,6 +48,7 @@
         <span class="marca__sub">Portal oficial</span>
       </div>
     </a>
+    <button id="trigger-menu" class="header__burger" href="#popup-menu"><i class="ri-menu-line"></i></button>
   </div>
 
   <nav>
@@ -58,11 +60,9 @@
         <li><a href="crear-cuenta.html">Crear Cuenta</a></li>
       </ul>
 
-      <a class="header__burger" href="#popup-menu"><i class="ri-menu-line"></i></a>
-
-    <div id="popup-menu hidden">
-      <a  class="close-popup" href="#"><i class="ri-close-line"></i></a>
-      <ul class="menu-popup nav">
+    <div id="popup-menu">
+      <button id="close-menu" class="close-popup" href="#"><i class="ri-close-line"></i></button>
+      <ul class="menu-popup">
         <li><a href="index.html" aria-current="page">Inicio</a></li>
         <li><a href="historia.html">Historia</a></li>
         <li><a href="titulos.html">Títulos</a></li>
@@ -109,7 +109,7 @@
 
         <div class="lateral">
             <h3 class="mini">Competiciones 2026/27</h3>
-            <div class="filtros" id="filter-container">
+            <div class="filtros">
               <a class="dato-clave" data-region="premier" href="https://share.google/hUzuMEbw8IWcE6bVq" target="_blank" rel="noopener noreferrer">Premier League</a>
               <a class="dato-clave" data-region="ucl" href="https://share.google/Y6Kuutb5pBxF9qXgn" target="_blank" rel="noopener noreferrer">Champions League</a>
               <a class="dato-clave" data-region="facup" href="https://share.google/6yZjI0ZALStpv9Cll" target="_blank" rel="noopener noreferrer">FA Cup</a>
@@ -157,21 +157,25 @@
                 <button type="button" aria-pressed="false">Visitante</button>
                 <button type="button" aria-pressed="false">Tercera</button>
               </div>
-              <button class="btn-like"><i class="ri-heart-line celeste"></i>4800</button>
+              <button class="btn-like"><i class="ri-heart-line celeste"></i></button>
             </div>
 
             <div class="kit-escena">
               <picture>
                 <source srcset="media/camisa_titular_frente.avif" type="image/avif">
                 <source srcset="media/camisa_titular_frente.webp" type="image/webp">
-                <img src="media/camisa_titular_frente.jpg" alt="">
+                <img id="imagen-rotativa" src="media/camisa_titular_frente.jpg" alt="Imagen Rotativa">
               </picture>
             </div>
             <div class="kit-control">
-                  <button type="button"><i class="ri-arrow-left-s-line"></i></button>
-                  <div class="puntos"><span class="activo"></span><span></span><span></span></div>
+                  <button id="next" type="button"><i class="ri-arrow-left-s-line"></i></button>
+                  <div class="puntos">
+                    <span class="activo"></span>
+                    <span></span>
+                    <span></span>
+                  </div>
                   <span class="kit-contador">1 / 3</span>
-                  <button type="button"><i class="ri-arrow-right-s-line"></i></button>
+                  <button id="back" type="button"><i class="ri-arrow-right-s-line"></i></button>
                 </div>
             
           </div>
