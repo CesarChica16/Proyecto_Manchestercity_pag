@@ -1,22 +1,25 @@
-Manchester City - Fan Page
+# Manchester City - Fan Page
 
 Portal de aficionados del Manchester City hecho con HTML, CSS y JavaScript. Esta entrega añade interacción con JavaScript a la maquetación de la PEC 4, sobre el mismo proyecto y repositorio.
 
-Web publicada: https://proyectomanchestercitypec4.vercel.app/
+## Enlaces del proyecto
 
-Tecnologías
+- [Repositorio en GitHub](https://github.com/CesarChica16/Proyecto_Manchestercity_pag)
+- [Web publicada en Vercel](https://proyectomanchestercitypec4.vercel.app/)
+
+## Tecnologías
 HTML5
 CSS3
 JavaScript (archivos externos en js/menu.js y js/index.js)
 Remixicon (iconos)
-Páginas del proyecto
+## Páginas del proyecto
 Página	Archivo	JavaScript
 Inicio	index.html	Sí
 Historia	historia.html	Menú pop-up
 Títulos	titulos.html	Menú pop-up
 Jugadores	jugadores.html	Menú pop-up (pop-up de jugadores pendiente)
 Crear Cuenta	crear-cuenta.html	Menú pop-up
-Interacciones añadidas
+## Interacciones añadidas
 
 El menú pop-up está en todas las páginas (js/menu.js). El resto está en la página de Inicio (js/index.js).
 
@@ -28,6 +31,7 @@ Botón de like	Al pulsarlo, el corazón vacío cambia a un corazón relleno y el
 Botón de compartir	En el footer, abre el menú de compartir del dispositivo (WhatsApp, Instagram, X, etc.). Si el navegador no lo permite, copia el enlace de la página.
 Enlaces del footer	Los botones llevan a la web oficial del club (mancity.com) y a su Instagram oficial (@mancity). Los enlaces de navegación llevan a cada página y a las secciones de la home (mapa, equipaciones y afición digital).
 
+```mermaid
 flowchart TD
     A[El usuario pulsa Local, Visitante o Tercera] --> B[Se guarda la equipación actual]
     B --> C[El índice de imagen vuelve a 0]
@@ -36,9 +40,9 @@ flowchart TD
     C --> F[Se actualiza el corazón del like]
     D --> G[El usuario usa las flechas]
     G --> H[Cambia a la imagen siguiente o anterior]
+```
 
-
-    Bloques pendientes de la PEC 4
+## Bloques pendientes de la PEC 4
 
 Estos bloques dependen de JavaScript y están en desarrollo:
 
