@@ -20,6 +20,7 @@
   --card: #1E293B;
   --card-alta: #243247;
   --borde: #334155;
+  --primario: #38BDF8;
   --secundario: #0284C7;
   --texto: #FFFFFF;
   --texto-suave: #94A3B8;
@@ -193,12 +194,11 @@ button {
   inset: 0 0 auto 0; 
   z-index: 50;
   background: var(--celeste);
-  backdrop-filter: blur((var(--size-xs)));
+  backdrop-filter: blur(var(--size-xs));
   color: var(--marino);
   border-bottom: var(--very-small) solid var(--marino);
   box-shadow: 0 var(--size-xxs) var(--size-md) var(--bg-hondo);
 }
-
 
 .header__barra {
   position: relative;
@@ -223,7 +223,6 @@ button {
 .marca img { 
   height: var(--size-lg); 
   width: auto; 
-  filter: drop-shadow(0 (var(--small))(var(--size-xxs))(var(--marino))); 
 }
 
 .marca__nombre {
@@ -257,14 +256,13 @@ button {
   padding: var(--size-xxs);
   border-radius: var(--radio);
   border: var(--very-small) solid var(--marino);
-  box-shadow: 0 var(--size-xxs) var(--size-s) var(--bg-hondo);
 }
 
 .nav a {
   display: inline-flex; 
   align-items: center; 
   gap: var(--size-xxs);
-  padding: var(--size-xxs) var(--size-s);
+  padding: var(--size-xxs) var(--size-xs);
   border-radius: var(--radio);
   font-size: var(--size-s); 
   font-weight: 500;
@@ -335,9 +333,9 @@ button {
   justify-content: center;
   border-radius: var(--radio-small);
   gap: var(--size-s);
-  background: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur(.75rem);
-  -webkit-backdrop-filter: blur(.75rem);
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(var(--size-xs));
+  -webkit-backdrop-filter: blur(var(--size-xs));
   margin: var(--size-xxs);
 
   &.active {
@@ -528,7 +526,7 @@ main {
 h1.titulo {
   font-family: var(--fuente-titulo); 
   font-weight: 800;
-  font-size: clamp((var(--size-lg)), 4vw + (var(--size-s)), (var(--size-xlg)));
+  font-size: clamp(var(--size-lg), 4vw + var(--size-s), var(--size-xlg));
   text-transform: uppercase; 
   line-height: 1.1;
   padding: var(--size-xs) 0;
@@ -740,7 +738,6 @@ h1.titulo {
   gap: var(--size-xxs);
 }
 
-
 .kit-selector { 
   display: flex;
   gap: var(--size-xxs); 
@@ -749,7 +746,7 @@ h1.titulo {
   border-radius: var(--radio);
   margin: var(--size-md) 0 0 0;
   background: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur((var(--size-xs)));
+  backdrop-filter: blur(var(--size-xs));
   -webkit-backdrop-filter: blur((var(--size-xs)));
 }
 
@@ -773,8 +770,8 @@ h1.titulo {
 }
 
 .kit-selector button[aria-pressed="true"] {
-  background: var(--texto); 
-  color: var(--tinta); 
+  background: var(--celeste); 
+  color: var(--texto); 
   font-weight: 700;
   display: flex;
   flex-wrap: wrap;
@@ -794,7 +791,7 @@ h1.titulo {
   font-weight: 700;
   margin: var(--size-md) 0 0 0;
   background: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur((var(--size-xs)));
+  backdrop-filter: blur(var(--size-xs));
   -webkit-backdrop-filter: blur((var(--size-xs)));
 }
 
@@ -837,7 +834,7 @@ h1.titulo {
   display: flex; 
   align-items: center; 
   justify-content: center;
-  background: radial-gradient(circle at 50% 40%, (var(--marino)), (var(--transparent))), var(--bg);
+  background: radial-gradient(circle at 50% 40%, var(--marino), var(--transparent)), var(--bg);
   border: var(--very-small) solid var(--borde); 
   border-radius: var(--radio-small); 
   margin: var(--size-md) 0 0 0;
@@ -858,7 +855,7 @@ h1.titulo {
 .kit-diapositiva svg { 
   width: 100%; 
   height: 100%; 
-  filter: drop-shadow0 (var(--size-s)) (var(--size-md)) (var(--card)); 
+  filter: drop-shadow(var(--size-s)) (var(--size-md)) (var(--card)); 
 }
 
 .kit-diapositiva--vacia {
@@ -1251,12 +1248,12 @@ textarea:focus, input:focus, select:focus {
   border-radius: var(--size-xxs);
 }
 
-.pie h4 { 
+.pie h1 { 
   font-family: var(--fuente-titulo); 
   font-weight: 700; 
   font-size: var(--size-md); 
   letter-spacing: .05em; 
-  text-transform: uppercase; 
+  text-transform: uppercase;
 }
 
 .pie ul { 
@@ -1291,7 +1288,7 @@ textarea:focus, input:focus, select:focus {
 .pie__base strong { 
   text-transform: uppercase; 
   letter-spacing: .05em; 
-  color: var(--tinta); 
+  color: var(--tinta);
 }
 
 @media (min-width: 768px) { 
@@ -1448,6 +1445,70 @@ textarea:focus, input:focus, select:focus {
   border-color: var(--celeste); 
 }
 
+/* ========== equipo ========== */
+
+.jugador-boton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.jugador-boton:hover {
+  color: var(--primario);
+}
+
+.jugador-popup {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(50%, 384px);
+  max-height: 90vh;
+  background-color: var(--celeste);
+  padding: var(--size-md);
+  border: var(--small) solid var(--texto);
+  border-radius: var(--radio-small);
+  color: var(--tinta);
+  text-align: center;
+}
+
+.jugador-popup::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(var(--small));
+  -webkit-backdrop-filter: blur(var(--small));
+}
+
+.jugador-popup img {
+  width: 100%;
+  max-height: 50vh;
+  object-fit: contain;
+  border-radius: var(--size-xs);
+}
+
+.jugador-popup__cerrar {
+  position: absolute;
+  top: var(--size-xxs);
+  right: var(--size-xxs);
+  width: var(--size-lg);
+  height: var(--size-lg);
+  border-radius: 70%;
+  color: var(--tinta);
+  font-size: var(--size-md);
+  cursor: pointer;
+}
+
+.tarjeta-jugador {
+  padding: var(--size-xxs) 0 0 0;
+}
+
+.textwhite {
+  color: var(--texto);
+}
+
 /* ========== historia ========== */
 
 .tarjeta {
@@ -1479,7 +1540,7 @@ textarea:focus, input:focus, select:focus {
 .h-seccion {
   font-family: var(--fuente-titulo); 
   font-weight: 700;
-  font-size: clamp((var(--size-md)), 1.5vw + (var(--size-s)), (var(--size-lg)));
+  font-size: clamp(var(--size-md), 1.5vw + var(--size-s), var(--size-lg));
   text-transform: uppercase; 
   letter-spacing: -.01em; 
   margin-top: var(--small);

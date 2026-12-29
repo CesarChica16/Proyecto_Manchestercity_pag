@@ -75,6 +75,9 @@
         </div>
       </div>
 
+
+      <!--  jugadores -->
+
       <section class="rejilla rejilla--jugadores line" aria-label="Jugadores">
 
         <article class="ficha" data-pos="portero">
@@ -83,8 +86,8 @@
             <span class="ficha__dorsal">#1</span>
           </div>
           <div>
-            <h2>Gianluigi Donnarumma</h2>
-            <span>Francia • Juego aéreo y salida de balón</span>
+            <h2><button type="button" class="jugador-boton" id="abrir-donnarumma">Gianluigi Donnarumma</button></h2>
+            <p>Italia • Juego aéreo y salida de balón</p>
           </div>
           <div class="ficha__pie">
             <span>Guante de Oro EPL</span>
@@ -92,13 +95,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-donnarumma" aria-labelledby="nombre-donnarumma">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-donnarumma" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/donnaruma.avif" type="image/avif">
+            <source srcset="media/jugadores/donnaruma.webp" type="image/webp">
+            <img  src="media/jugadores/donnaruma.jpg" alt="Gianluigi Donnarumma">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-donnarumma">Gianluigi Donnarumma</h2>
+          <p class="textwhite">Portero · Dorsal 1</p>
+        </dialog>
+
         <article class="ficha" data-pos="defensa">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Defensa</span>
             <span class="ficha__dorsal">#3</span>
           </div>
           <div>
-            <h2>Rúben Dias</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-rubendias">Rúben Dias</button></h2>
             <p>Portugal • Central y líder defensivo</p>
           </div>
           <div class="ficha__pie">
@@ -107,13 +121,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-rubendias" aria-labelledby="nombre-rubendias">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-rubendias" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/ruben-dias.avif" type="image/avif">
+            <source srcset="media/jugadores/ruben-dias.webp" type="image/webp">
+            <img  src="media/jugadores/ruben-dias.jpg" alt="Rúben Dias">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-rubendias">Rúben Dias</h2>
+          <p class="textwhite">Defensa · Dorsal 3</p>
+        </dialog>
+
         <article class="ficha" data-pos="defensa">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Defensa</span>
             <span class="ficha__dorsal">#33</span>
           </div>
           <div>
-            <h2>Nico O'Reilly</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-nicoreilly">Nico O'Reilly</button></h2>
             <p>Inglaterra • Central y líder defensivo</p>
           </div>
           <div class="ficha__pie">
@@ -122,13 +147,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-nicoreilly" aria-labelledby="nombre-nicoreilly">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-nicoreilly" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/nico-oreilly.avif" type="image/avif">
+            <source srcset="media/jugadores/nico-oreilly.webp" type="image/webp">
+            <img  src="media/jugadores/nico-oreilly.jpg" alt="Nico O'Reilly">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-nicoreilly">Nico O'Reilly</h2>
+          <p class="textwhite">Defensa · Dorsal 33</p>
+        </dialog>
+
         <article class="ficha" data-pos="defensa">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Defensa</span>
             <span class="ficha__dorsal">#24</span>
           </div>
           <div>
-            <h2>Joško Gvardiol</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-joskogvardiol">Joško Gvardiol</button></h2>
             <p>Croacia • Lateral izquierdo y central</p>
           </div>
           <div class="ficha__pie">
@@ -136,6 +172,17 @@
             <span>Zurdo</span>
           </div>
         </article>
+
+        <dialog class="jugador-popup" id="popup-joskogvardiol" aria-labelledby="nombre-joskogvardiol">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-joskogvardiol" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/josko-gvardiol.avif" type="image/avif">
+            <source srcset="media/jugadores/josko-gvardiol.webp" type="image/webp">
+            <img  src="media/jugadores/josko-gvardiol.jpg" alt="Joško Gvardiol">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-joskogvardiol">Joško Gvardiol</h2>
+          <p class="textwhite">Defensa · Dorsal 24</p>
+        </dialog>
 
         <article class="ficha" data-pos="defensa">
           <div class="ficha__cabeza celeste">
@@ -159,7 +206,7 @@
           </div>
           <div>
             <h2>Elliot Anderson </h2>
-            <p>Inglaterra• Pivote organizador</p>
+            <p>Inglaterra • Pivote organizador</p>
           </div>
           <div class="ficha__pie">
             <span>MVP EPL</span>
@@ -219,7 +266,7 @@
           </div>
           <div>
             <h2>Jérémy Doku</h2>
-            <p>Belgica• Extremo desequilibrante</p>
+            <p>Bélgica • Extremo desequilibrante</p>
           </div>
           <div class="ficha__pie">
             <span>Perfil</span>
@@ -234,7 +281,7 @@
           </div>
           <div>
             <h2>Antoine Semenyo</h2>
-            <p>Ghana• Extremo desequilibrante</p>
+            <p>Ghana • Extremo desequilibrante</p>
           </div>
           <div class="ficha__pie">
             <span>Perfil</span>
@@ -267,13 +314,13 @@
         <div class="pie__marca"><span>Manchester City</span></div>
         <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
         <div class="pie__redes">
-          <span><i class="ri-share-line"></i></span>
-          <span><i class="ri-global-line"></i></span>
-          <span><i class="ri-football-line"></i></span>
+          <button href="https://x.com/ManCityES"><span><i class="ri-twitter-x-line"></i></span></button>
+          <button href="https://es.mancity.com/"><span><i class="ri-global-line"></i></span></button>
+          <button href="https://www.instagram.com/mancity/?hl=es"><span><i class="ri-instagram-line"></i></span></button>
         </div>
       </div>
       <div>
-        <h4>Navegación</h4>
+        <h1>Navegación</h1>
         <ul>
           <li><a href="index.html#mapa-interactivo">Mapa Interactivo</a></li>
           <li><a href="historia.html">Historia</a></li>
@@ -282,11 +329,11 @@
         </ul>
       </div>
       <div>
-        <h4>Afición y Cuenta</h4>
+        <h1>Afición y Cuenta</h1>
         <ul>
           <li><a href="crear-cuenta.html">Crear Cuenta Citizen</a></li>
           <li><a href="index.html#equipaciones">Equipaciones 2026/27</a></li>
-          <li><a href="index.html#grada-digital">Afición Digital</a></li>
+          <li><a href="index.html#nuevo-comentario">Afición Digital</a></li>
         </ul>
       </div>
     </div>

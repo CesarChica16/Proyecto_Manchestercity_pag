@@ -10,7 +10,7 @@ Portal de aficionados del Manchester City hecho con HTML, CSS y JavaScript. Esta
 ## Tecnologías
 HTML5
 CSS3
-JavaScript (archivos externos en js/menu.js y js/index.js)
+JavaScript (archivos externos en js/index.js)
 Remixicon (iconos)
 ## Páginas del proyecto
 Página	Archivo	JavaScript
@@ -21,7 +21,7 @@ Jugadores	jugadores.html	Menú pop-up (pop-up de jugadores pendiente)
 Crear Cuenta	crear-cuenta.html	Menú pop-up
 ## Interacciones añadidas
 
-El menú pop-up está en todas las páginas (js/menu.js). El resto está en la página de Inicio (js/index.js).
+El menú pop-up está en todas las páginas (js/index.js). El resto está en la página de Inicio (js/index.js).
 
 Interacción	Cómo funciona
 Menú pop-up (todas las páginas)	El botón de las tres rayas añade la clase active al menú y la X se la quita.
