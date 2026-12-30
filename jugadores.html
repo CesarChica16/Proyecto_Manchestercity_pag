@@ -70,7 +70,18 @@
         <div class="dato-clave"><i class="ri-presentation-fill icono"></i>
           <div>
             <span>Cuerpo Técnico</span>
-            <p class="lead">Enzo Maresca</p>
+            <p><button type="button" class="jugador-boton" id="abrir-maresca">Enzo Maresca</button></p>
+
+            <dialog class="jugador-popup" id="popup-maresca" aria-labelledby="nombre-maresca">
+              <button type="button" class="jugador-popup__cerrar" id="cerrar-maresca" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+              <picture>
+                <source srcset="media/jugadores/enzo_maresca.avif" type="image/avif">
+                <source srcset="media/jugadores/enzo_maresca.webp" type="image/webp">
+                <img  src="media/jugadores/enzo_maresca.jpg" alt="Enzo Maresca">
+             </picture>
+              <h2 class="tarjeta-jugador" id="nombre-maresca">Enzo Maresca</h2>
+              <p class="textwhite">Coach</p>
+            </dialog>
           </div>
         </div>
       </div>
@@ -190,7 +201,7 @@
             <span class="ficha__dorsal">#45</span>
           </div>
           <div>
-            <h2>Abdukodir Khusanov</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-khusanov">Abdukodir Khusanov</button></h2>
             <p>Uzbekistán • Lateral izquierdo y central</p>
           </div>
           <div class="ficha__pie">
@@ -199,13 +210,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-khusanov" aria-labelledby="nombre-khusanov">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-khusanov" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/abdukodir-khusanov.avif" type="image/avif">
+            <source srcset="media/jugadores/abdukodir-khusanov.webp" type="image/webp">
+            <img  src="media/jugadores/abdukodir-khusanov.jpg" alt="Abdukodir Khusanov">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-khusanov">Abdukodir Khusanov</h2>
+          <p class="textwhite">Defensa · Dorsal 45</p>
+        </dialog>
+
         <article class="ficha" data-pos="medio">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Mediocentro</span>
             <span class="ficha__dorsal">#5</span>
           </div>
           <div>
-            <h2>Elliot Anderson </h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-anderson">Elliot Anderson</button></h2>
             <p>Inglaterra • Pivote organizador</p>
           </div>
           <div class="ficha__pie">
@@ -214,13 +236,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-anderson" aria-labelledby="nombre-anderson">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-anderson" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/elliot-anderson.avif" type="image/avif">
+            <source srcset="media/jugadores/elliot-anderson.webp" type="image/webp">
+            <img  src="media/jugadores/elliot-anderson.jpg" alt="Elliot Anderson">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-anderson">Elliot Anderson</h2>
+          <p class="textwhite">Mediocentro · Dorsal 5</p>
+        </dialog>
+
         <article class="ficha" data-pos="medio">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Mediocentro</span>
             <span class="ficha__dorsal">#47</span>
           </div>
           <div>
-            <h2>Phil Foden</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-foden">Phil Foden</button></h2>
             <p>Inglaterra • Mediapunta y extremo</p>
           </div>
           <div class="ficha__pie">
@@ -229,13 +262,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-foden" aria-labelledby="nombre-foden">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-foden" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/phil-foden.avif" type="image/avif">
+            <source srcset="media/jugadores/phil-foden.webp" type="image/webp">
+            <img  src="media/jugadores/phil-foden.jpg" alt="Phil Foden">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-foden">Phil Foden</h2>
+          <p class="textwhite">Mediocentro · Dorsal 47</p>
+        </dialog>
+
         <article class="ficha" data-pos="medio">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Mediocentro</span>
             <span class="ficha__dorsal">#10</span>
           </div>
           <div>
-            <h2>Rayan Cherki</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-cherki">Rayan Cherki</button></h2>
             <p>Francia • Interior y extremo derecho</p>
           </div>
           <div class="ficha__pie">
@@ -244,13 +288,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-cherki" aria-labelledby="nombre-cherki">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-cherki" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/rayan-cherki.avif" type="image/avif">
+            <source srcset="media/jugadores/rayan-cherki.webp" type="image/webp">
+            <img  src="media/jugadores/rayan-cherki.jpg" alt="Rayan Cherki">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-cherki">Rayan Cherki</h2>
+          <p class="textwhite">Mediocentro · Dorsal 10</p>
+        </dialog>
+
         <article class="ficha" data-pos="delantero">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Delantero</span>
             <span class="ficha__dorsal">#9</span>
           </div>
           <div>
-            <h2>Erling Haaland</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-haaland">Erling Haaland</button></h2>
             <p>Noruega • Delantero centro</p>
           </div>
           <div class="ficha__pie">
@@ -259,13 +314,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup-haaland" id="popup-haaland" aria-labelledby="nombre-haaland">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-haaland" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/erling-haaland.avif" type="image/avif">
+            <source srcset="media/jugadores/erling-haaland.webp" type="image/webp">
+            <img  src="media/jugadores/erling-haaland.jpg" alt="Erling Haaland">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-haaland">Erling Haaland</h2>
+          <p class="textwhite">Delantero · Dorsal 9</p>
+        </dialog>
+
         <article class="ficha" data-pos="delantero">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Delantero</span>
             <span class="ficha__dorsal">#11</span>
           </div>
           <div>
-            <h2>Jérémy Doku</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-doku">Jérémy Doku</button></h2>
             <p>Bélgica • Extremo desequilibrante</p>
           </div>
           <div class="ficha__pie">
@@ -274,13 +340,24 @@
           </div>
         </article>
 
+        <dialog class="jugador-popup" id="popup-doku" aria-labelledby="nombre-doku">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-doku" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/jeremy-doku.avif" type="image/avif">
+            <source srcset="media/jugadores/jeremy-doku.webp" type="image/webp">
+            <img  src="media/jugadores/jeremy-doku.jpg" alt="Jérémy Doku">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-doku">Jérémy Doku</h2>
+          <p class="textwhite">Delantero · Dorsal 11</p>
+        </dialog>
+
         <article class="ficha" data-pos="delantero">
           <div class="ficha__cabeza celeste">
             <span class="ficha__posicion">Delantero</span>
             <span class="ficha__dorsal">#42</span>
           </div>
           <div>
-            <h2>Antoine Semenyo</h2>
+            <h2><button type="button" class="jugador-boton" id="abrir-semenyo">Antoine Semenyo</button></h2>
             <p>Ghana • Extremo desequilibrante</p>
           </div>
           <div class="ficha__pie">
@@ -288,6 +365,17 @@
             <span>desborde</span>
           </div>
         </article>
+
+        <dialog class="jugador-popup" id="popup-semenyo" aria-labelledby="nombre-semenyo">
+          <button type="button" class="jugador-popup__cerrar" id="cerrar-semenyo" aria-label="Cerrar ventana"><i class="ri-close-line"></i></button>
+          <picture>
+            <source srcset="media/jugadores/semenyo.avif" type="image/avif">
+            <source srcset="media/jugadores/semenyo.webp" type="image/webp">
+            <img  src="media/jugadores/semenyo.jpg" alt="Antoine Semenyo">
+          </picture>
+          <h2 class="tarjeta-jugador" id="nombre-semenyo">Antoine Semenyo</h2>
+          <p class="textwhite">Delantero · Dorsal 42</p>
+        </dialog>
       </section>
 
        <!-- banner publicitario -->
@@ -312,15 +400,17 @@
     <div class="pie__cols">
       <div>
         <div class="pie__marca"><span>Manchester City</span></div>
-        <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
+          <p>Portal oficial del club con mapa interactivo del Etihad Stadium, muestrario de equipaciones, historia, palmarés y plantilla 2026/27.</p>
+        
         <div class="pie__redes">
-          <button href="https://x.com/ManCityES"><span><i class="ri-twitter-x-line"></i></span></button>
-          <button href="https://es.mancity.com/"><span><i class="ri-global-line"></i></span></button>
-          <button href="https://www.instagram.com/mancity/?hl=es"><span><i class="ri-instagram-line"></i></span></button>
+          <a class="dato-clave-redes" href="https://x.com/ManCityES" target="_blank" rel="noopener noreferrer" aria-label="Manchester City en X"><i class="ri-twitter-x-line"></i></a>
+          <a class="dato-clave-redes" href="https://es.mancity.com/" target="_blank" rel="noopener noreferrer" aria-label="Web oficial del Manchester City"><i class="ri-global-line"></i></a>
+          <a class="dato-clave-redes" href="https://www.instagram.com/mancity/" target="_blank" rel="noopener noreferrer" aria-label="Manchester City en Instagram"><i class="ri-instagram-line"></i></a>
         </div>
+
       </div>
       <div>
-        <h1>Navegación</h1>
+        <h2>Navegación</h2>
         <ul>
           <li><a href="index.html#mapa-interactivo">Mapa Interactivo</a></li>
           <li><a href="historia.html">Historia</a></li>
@@ -329,11 +419,11 @@
         </ul>
       </div>
       <div>
-        <h1>Afición y Cuenta</h1>
+        <h2>Afición y Cuenta</h2>
         <ul>
           <li><a href="crear-cuenta.html">Crear Cuenta Citizen</a></li>
           <li><a href="index.html#equipaciones">Equipaciones 2026/27</a></li>
-          <li><a href="index.html#nuevo-comentario">Afición Digital</a></li>
+          <li><a href="index.html#aficion-digital">Afición Digital</a></li>
         </ul>
       </div>
     </div>

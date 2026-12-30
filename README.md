@@ -17,7 +17,7 @@ Página	Archivo	JavaScript
 Inicio	index.html	Sí
 Historia	historia.html	Menú pop-up
 Títulos	titulos.html	Menú pop-up
-Jugadores	jugadores.html	Menú pop-up (pop-up de jugadores pendiente)
+Jugadores	jugadores.html	Menú pop-up
 Crear Cuenta	crear-cuenta.html	Menú pop-up
 ## Interacciones añadidas
 
@@ -26,7 +26,7 @@ El menú pop-up está en todas las páginas (js/index.js). El resto está en la 
 Interacción	Cómo funciona
 Menú pop-up (todas las páginas)	El botón de las tres rayas añade la clase active al menú y la X se la quita.
 Selector de equipaciones	Los botones Local, Visitante y Tercera cambian las imágenes, el título, la descripción y la paleta de colores de la equipación.
-Carrusel de imágenes	Las flechas cambian entre las 3 imágenes de cada equipación (frente, trasera y equipo completo). También avanza sola cada 4 segundos y se pausa cuando el ratón está encima. Los puntos y el contador indican la imagen actual.
+Carrusel de imágenes	Las flechas cambian entre las 3 imágenes de cada equipación (frente, trasera y equipo completo). También avanza sola cada 3 segundos y se pausa cuando el ratón está encima. Los puntos y el contador indican la imagen actual.
 Botón de like	Al pulsarlo, el corazón vacío cambia a un corazón relleno y el botón cambia de color. Cada equipación guarda su propio like en el navegador (localStorage).
 Botón de compartir	En el footer, abre el menú de compartir del dispositivo (WhatsApp, Instagram, X, etc.). Si el navegador no lo permite, copia el enlace de la página.
 Enlaces del footer	Los botones llevan a la web oficial del club (mancity.com) y a su Instagram oficial (@mancity). Los enlaces de navegación llevan a cada página y a las secciones de la home (mapa, equipaciones y afición digital).

@@ -26,6 +26,12 @@
   --texto-suave: #94A3B8;
   --transparent: transparent;
 
+  --rojo-suave: #FCA5A5;
+  --rojo: #F87171;
+
+  --haalandsoft: #e2d92d;
+  --haalanddore: #837d14;
+
   /* ========== sizes ========== */
   --very-small: .0063rem;  /* 1px */
   --small: .125rem;        /* 2px */
@@ -533,7 +539,7 @@ h1.titulo {
 }
 
 .encabezado p.lead {
-  max-width: 42rem; 
+  max-width: 672px; 
   margin-top: var(--size-xxs);
   font-size: var(--size-s); 
   line-height: 1.6; 
@@ -553,6 +559,44 @@ h1.titulo {
   color: var(--texto);
   text-decoration: none;
   flex-wrap: wrap;
+}
+
+.dato-clave-competiciones {
+  align-self: flex-start;
+  display: flex; 
+  align-items: center; 
+  gap: var(--size-xs);
+  padding: var(--size-xs) var(--size-md);
+  background: var(--card); 
+  border: var(--very-small) solid var(--borde); 
+  border-radius: var(--size-xs);
+  box-shadow: 0 var(--size-xs) var(--size-md) var(--bg-hondo);
+  color: var(--texto);
+  text-decoration: none;
+  flex-wrap: wrap;
+}
+
+.dato-clave-competiciones:hover {
+  text-decoration: underline;
+  color: var(--celeste);
+}
+
+.dato-clave-redes {
+  align-self: flex-start;
+  display: flex; 
+  align-items: center; 
+  gap: var(--size-xs);
+  padding: var(--size-xs) var(--size-md);
+  background: var(--card);
+  border-radius: var(--size-xs);
+  color: var(--texto);
+  flex-wrap: wrap;
+}
+
+.dato-clave-redes:hover {
+  scale: 104%;
+  color: var(--celeste);
+  transition: 0.3s;
 }
 
 .dato-clave .icono { 
@@ -792,7 +836,7 @@ h1.titulo {
   margin: var(--size-md) 0 0 0;
   background: rgba(15, 23, 42, 0.55);
   backdrop-filter: blur(var(--size-xs));
-  -webkit-backdrop-filter: blur((var(--size-xs)));
+  -webkit-backdrop-filter: blur(var(--size-xs));
 }
 
 .btn-like:hover { 
@@ -802,6 +846,9 @@ h1.titulo {
 
 .btn-like:active { 
   transform: scale(.95); 
+  border-color: var(--celeste); 
+  scale: 103%;
+  transition: 0.3s;
 }
 
 .btn-like[aria-pressed="true"] {
@@ -1248,7 +1295,7 @@ textarea:focus, input:focus, select:focus {
   border-radius: var(--size-xxs);
 }
 
-.pie h1 { 
+.pie h2 { 
   font-family: var(--fuente-titulo); 
   font-weight: 700; 
   font-size: var(--size-md); 
@@ -1316,7 +1363,20 @@ textarea:focus, input:focus, select:focus {
   justify-content: space-between; 
   gap: var(--size-s);
   background: var(--marino); 
-  border: var(--very-small) solid var(--borde); 
+  border: var(--small) solid var(--borde); 
+  border-radius: var(--radio-small);
+  padding: var(--size-md); 
+  box-shadow: 0 var(--size-s) var(--size-md) -0.3125rem var(--bg-hondo);
+  transition: border-color .2s;
+}
+
+.ficha-titulo {
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-between; 
+  gap: var(--size-s);
+  background: var(--card); 
+  border: var(--small) solid var(--borde); 
   border-radius: var(--radio-small);
   padding: var(--size-md); 
   box-shadow: 0 var(--size-s) var(--size-md) -0.3125rem var(--bg-hondo);
@@ -1324,7 +1384,9 @@ textarea:focus, input:focus, select:focus {
 }
 
 .ficha:hover { 
-  border-color: var(--secundario);
+  border-color: var(--primario);
+  scale: 102%;
+  transition: 0.3s;
 }
 
 .ficha[hidden] { 
@@ -1375,7 +1437,7 @@ textarea:focus, input:focus, select:focus {
 
 .ficha p { 
   margin-top: var(--size-xxs); 
-  font-size: var(--size-xs); 
+  font-size: var(--size-s); 
   line-height: 1.6; 
   color: var(--texto-suave); 
 }
@@ -1386,12 +1448,13 @@ textarea:focus, input:focus, select:focus {
   justify-content: space-between; 
   gap: var(--size-xxs);
   padding-top: var(--size-xs); 
-  border-top: var(--very-small) solid var(--borde);
+  border-top: var(--very-small) solid var(--texto);
   font-size: var(--size-xs);
 }
 
 .ficha__pie span:first-child { 
-  color: var(--texto-suave); 
+  color: var(--texto-suave);
+  font-size: var(--size-s); 
 }
 
 .ficha__pie span:last-child { 
@@ -1409,7 +1472,7 @@ textarea:focus, input:focus, select:focus {
 
 .ficha__posicion {
   display: inline-flex; 
-  padding: var(--small) var(--size-xs);
+  padding: var(--size-xxs) var(--size-xs);
   background: var(--bg); 
   border: var(--very-small) solid var(--card-alta); 
   border-radius: var(--radio);
@@ -1421,11 +1484,12 @@ textarea:focus, input:focus, select:focus {
 }
 
 .boton:hover { 
-  background: var(--marino); 
+  background: var(--texto); 
 }
 
 .boton:active { 
   transform: scale(.98); 
+  transition: 0.3s;
 }
 
 .boton--ancho { 
@@ -1442,7 +1506,7 @@ textarea:focus, input:focus, select:focus {
 
 .boton--sec:hover { 
   background: var(--card-alta); 
-  border-color: var(--celeste); 
+  border-color: var(--primario); 
 }
 
 /* ========== equipo ========== */
@@ -1468,7 +1532,21 @@ textarea:focus, input:focus, select:focus {
   margin: auto;
   width: min(50%, 384px);
   max-height: 90vh;
-  background-color: var(--celeste);
+  background: linear-gradient(160deg, var(--primario) 0%, var(--texto) 45%, var(--celeste) 100%);
+  padding: var(--size-md);
+  border: var(--small) solid var(--texto);
+  border-radius: var(--radio-small);
+  color: var(--tinta);
+  text-align: center;
+}
+
+.jugador-popup-haaland {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(50%, 384px);
+  max-height: 90vh;
+  background: linear-gradient(160deg, var(--haalandsoft) 0%, var(--texto) 45%, var(--haalanddore) 100%);
   padding: var(--size-md);
   border: var(--small) solid var(--texto);
   border-radius: var(--radio-small);
@@ -1477,6 +1555,12 @@ textarea:focus, input:focus, select:focus {
 }
 
 .jugador-popup::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(var(--small));
+  -webkit-backdrop-filter: blur(var(--small));
+}
+
+.jugador-popup-haaland::backdrop {
   background: rgba(0, 0, 0, 0.55);
   backdrop-filter: blur(var(--small));
   -webkit-backdrop-filter: blur(var(--small));
@@ -1506,7 +1590,7 @@ textarea:focus, input:focus, select:focus {
 }
 
 .textwhite {
-  color: var(--texto);
+  color: var(--borde);
 }
 
 /* ========== historia ========== */
@@ -1759,16 +1843,17 @@ textarea:focus, input:focus, select:focus {
 
 .campo .ayuda { 
   margin-top: var(--small); 
-  font-size: var(--size-xs); 
+  font-size: var(--size-s); 
   color: var(--texto-suave); 
 }
 
 .campo .error { 
   margin-top: var(--small); 
-  font-size: var(--size-xs); 
-  color: #FCA5A5; }
+  font-size: var(--size-s); 
+  color: var(--rojo-suave); 
+}
 input:user-invalid { 
-  border-color: #F87171; 
+  border-color: var(--rojo); 
 }
 
 .exito {

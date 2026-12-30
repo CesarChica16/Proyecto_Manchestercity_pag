@@ -172,3 +172,107 @@ if (POPUP_JOSKOGVARDIOL) {
         POPUP_JOSKOGVARDIOL.close()
     })
 }
+
+const ABRIR_KHUSANOV = document.getElementById('abrir-khusanov')
+const CERRAR_KHUSANOV = document.getElementById('cerrar-khusanov')
+const POPUP_KHUSANOV = document.getElementById('popup-khusanov')
+if (POPUP_KHUSANOV) {
+    ABRIR_KHUSANOV.addEventListener('click', () => {
+        POPUP_KHUSANOV.showModal()
+    })
+
+    CERRAR_KHUSANOV.addEventListener('click', () => {
+        POPUP_KHUSANOV.close()
+    })
+}
+
+const ABRIR_ANDERSON = document.getElementById('abrir-anderson')
+const CERRAR_ANDERSON = document.getElementById('cerrar-anderson')
+const POPUP_ANDERSON = document.getElementById('popup-anderson')
+if (POPUP_ANDERSON) {
+    ABRIR_ANDERSON.addEventListener('click', () => {
+        POPUP_ANDERSON.showModal()
+    })
+
+    CERRAR_ANDERSON.addEventListener('click', () => {
+        POPUP_ANDERSON.close()
+    })
+}
+
+const ABRIR_FODEN = document.getElementById('abrir-foden')
+const CERRAR_FODEN = document.getElementById('cerrar-foden')
+const POPUP_FODEN = document.getElementById('popup-foden')
+if (POPUP_FODEN) {
+    ABRIR_FODEN.addEventListener('click', () => {
+        POPUP_FODEN.showModal()
+    })
+
+    CERRAR_FODEN.addEventListener('click', () => {
+        POPUP_FODEN.close()
+    })
+}
+
+const ABRIR_CHERKI = document.getElementById('abrir-cherki')
+const CERRAR_CHERKI = document.getElementById('cerrar-cherki')
+const POPUP_CHERKI = document.getElementById('popup-cherki')
+if (POPUP_CHERKI) {
+    ABRIR_CHERKI.addEventListener('click', () => {
+        POPUP_CHERKI.showModal()
+    })
+
+    CERRAR_CHERKI.addEventListener('click', () => {
+        POPUP_CHERKI.close()
+    })
+}
+
+const ABRIR_HAALAND = document.getElementById('abrir-haaland')
+const CERRAR_HAALAND = document.getElementById('cerrar-haaland')
+const POPUP_HAALAND = document.getElementById('popup-haaland')
+if (POPUP_HAALAND) {
+    ABRIR_HAALAND.addEventListener('click', () => {
+        POPUP_HAALAND.showModal()
+    })
+
+    CERRAR_HAALAND.addEventListener('click', () => {
+        POPUP_HAALAND.close()
+    })
+}
+
+const ABRIR_DOKU = document.getElementById('abrir-doku')
+const CERRAR_DOKU = document.getElementById('cerrar-doku')
+const POPUP_DOKU = document.getElementById('popup-doku')
+if (POPUP_DOKU) {
+    ABRIR_DOKU.addEventListener('click', () => {
+        POPUP_DOKU.showModal()
+    })
+
+    CERRAR_DOKU.addEventListener('click', () => {
+        POPUP_DOKU.close()
+    })
+}
+
+const ABRIR_SEMENYO = document.getElementById('abrir-semenyo')
+const CERRAR_SEMENYO = document.getElementById('cerrar-semenyo')
+const POPUP_SEMENYO = document.getElementById('popup-semenyo')
+if (POPUP_SEMENYO) {
+    ABRIR_SEMENYO.addEventListener('click', () => {
+        POPUP_SEMENYO.showModal()
+    })
+
+    CERRAR_SEMENYO.addEventListener('click', () => {
+        POPUP_SEMENYO.close()
+    })
+}
+
+const ABRIR_MARESCA = document.getElementById('abrir-maresca')
+const CERRAR_MARESCA = document.getElementById('cerrar-maresca')
+const POPUP_MARESCA = document.getElementById('popup-maresca')
+if (POPUP_MARESCA) {
+    ABRIR_MARESCA.addEventListener('click', () => {
+        POPUP_MARESCA.showModal()
+    })
+
+    CERRAR_MARESCA.addEventListener('click', () => {
+        POPUP_MARESCA.close()
+    })
+}
