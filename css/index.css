@@ -105,6 +105,9 @@ ul {
 button {
   border: none;
   background: none;
+  font: inherit; 
+  color: inherit; 
+  cursor: pointer;
 
   &:hover {
     cursor: pointer;
@@ -113,12 +116,6 @@ button {
 
 h1, h2, h3, h4, p { 
   margin: 0;
-}
-
-button { 
-  font: inherit; 
-  color: inherit; 
-  cursor: pointer;
 }
 
 ::selection { 
@@ -355,6 +352,7 @@ button {
   gap: var(--size-xxs);
   padding: var(--size-s);
   margin: var(--size-s);
+  justify-content: center;
 }
 
 .menu-popup a {
@@ -365,7 +363,9 @@ button {
   border-radius: var(--radio);
   font-size: var(--size-s); 
   font-weight: 500; 
-  color: var(--texto-suave);
+  color: var(--texto);
+  margin: var(--size-xxs);
+  justify-content: center;
 }
 
 .menu-popup a:hover { 
@@ -419,6 +419,41 @@ button {
   .btn-menu { 
     display: none !important;
   }
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#cerrar-sesion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  padding: var(--size-s);
+  background: transparent;
+  border: none;
+  color: var(--texto);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+
+#menu-salir {
+  text-align: center;
+}
+
+#cerrar-sesion:hover {
+  display: flex;
+  color: var(--celeste);
+  text-decoration: underline;
+}
+
+#nombre-perfil {
+  display: flex;
+  color: var(--primario);
+  font-weight: 700;
+  justify-content: center;
 }
 
 /* ========== hero ========== */
@@ -840,21 +875,25 @@ h1.titulo {
 }
 
 .btn-like:hover { 
-  background: var(--card-alta); 
-  border-color: var(--celeste); 
+  color: var(--texto); 
 }
 
 .btn-like:active { 
   transform: scale(.95); 
-  border-color: var(--celeste); 
+  color: var(--celeste); 
   scale: 103%;
   transition: 0.3s;
 }
 
 .btn-like[aria-pressed="true"] {
-  background: var(--celeste); 
-  border-color: var(--celeste);
+  background: var(--card); 
+  color: var(--celeste);
   box-shadow: 0 0 var(--size-xs) var(--celeste);
+}
+
+.btn-voto[aria-pressed="true"] {
+  background: var(--card);
+  color: var(--primario);
 }
 
 .aviso {

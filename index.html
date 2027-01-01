@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <script defer src="js/index.js"></script>
+    <script defer src="js/demo.js"></script>
 
     <!-- Primary Meta Tags -->
     <title>Manchester City - Fan Page</title>
@@ -68,6 +69,8 @@
         <li><a href="titulos.html">Títulos</a></li>
         <li><a href="jugadores.html">Jugadores</a></li>
         <li><a href="crear-cuenta.html" data-path="crear-cuenta">Crear Cuenta</a></li>
+        <li id="menu-perfil" hidden><span id="nombre-perfil"></span></li>
+        <li id="menu-salir" hidden><button type="button" id="cerrar-sesion">Cerrar sesión</button></li>
       </ul>
     </div>
 
@@ -145,18 +148,13 @@
         <div class="kit-grid">
           
           <div>
-            <div class="aviso hidden" id="aviso-like" role="status">
-              <span class="">Necesitas una cuenta para dar like a las equipaciones.</span>
-              <a href="crear-cuenta.html">Crear cuenta</a>
-            </div>
-
             <div class="kit-barra h-seccion">
               <div class="kit-selector">
                 <button type="button" data-kit="local" aria-pressed="true">Local</button>
                 <button type="button" data-kit="alterna" aria-pressed="false">Alterna</button>
                 <button type="button" data-kit="tercera" aria-pressed="false">Tercera</button>
               </div>
-              <button class="btn-like" id="btn-like" type="button" aria-pressed="false" aria-label="Dar like a esta equipación"><i class="ri-heart-fill"></i></button>
+              <button class="btn-like" id="btn-like" type="button" aria-pressed="false" aria-label="Dar like a esta equipación"><i class="ri-heart-line"></i></button>
             </div>
 
             <div class="kit-escena">
@@ -218,84 +216,25 @@
         </div>
       </section>
 
-      <!-- ====== aficion coment ====== -->
+      <!-- ====== aficion digital ====== -->
        
-      <section id="aficion-digital" class="line tarjeta--amplia">
-        <span>Afición digital // Moderación en directo</span>
-        <h2 class="h-seccion h-seccion--sep">Comentarios y Debates en Vivo de la Afición</h2>
+    <section id="aficion-digital" class="line tarjeta--amplia">
+      <span>Afición digital</span>
+      <h2 class="h-seccion h-seccion--sep celeste">Comentarios y Debates de la Afición</h2>
 
-        <div class="nuevo-comentario">
-          <div class="autor">
-            <div class="avatar"><i class="ri-user-line"></i></div>
-            <div>
-              <div class="autor__nombre"><span>Invitado</span></div>
-              <p class="lead">Crea una cuenta para publicar</p>
-            </div>
-          </div>
-          <label class="sr-only" for="comment-input">Tu comentario</label>
-          <textarea maxlength="280" rows="3" placeholder="Escribe tu opinión sobre el partido, táctica o equipaciones..."></textarea>
-          <div class="aviso hidden" role="status">
-            <span>Necesitas una cuenta para publicar comentarios.</span>
-            <a href="crear-cuenta.html">Crear cuenta</a>
-          </div>
+        <form id="form-comentario" class="nuevo-comentario">
+          <label for="comment-input">Tu comentario</label>
+          <textarea id="comment-input" maxlength="280" rows="3" placeholder="Escribe tu opinión..." required></textarea>
+
           <div class="comentario-pie">
-            <p>0 / 280 caracteres</p>
-            <div class="acciones">
-              <button class="boton boton--chico" type="button"><i class="ri-send-plane-2-line"></i>Publicar comentario</button>
-            </div>
+            <small id="contador-caracteres">0 / 280</small>
+            <button class="boton boton--chico" type="submit"><i class="ri-send-plane-2-line"></i>Publicar comentario</button>
           </div>
-        </div>
+         <p id="estado-comentario" role="status"></p>
+        </form>
 
-        <div class="muro">
-          <article class="comentario">
-            <div>
-              <div class="autor">
-                <div class="avatar">TF</div>
-                <div>
-                  <div class="autor__nombre"><span>@tactics_fan</span></div>
-                  <span>Hace 12 min</span>
-                </div>
-              </div>
-              <p>«El bloque defensivo en 4-4-2 escalonado fue clave para neutralizar las transiciones en el derbi. La cobertura de los carrileros con la nueva elástica local lució impecable.»</p>
-            </div>
-            <div class="comentario__pie">
-              <button class="btn-voto" type="button" data-votos="42" aria-pressed="false"><i class="ri-thumb-up-line"></i>42 votos</button>
-            </div>
-          </article>
-
-          <article class="comentario">
-            <div>
-              <div class="autor">
-                <div class="avatar">LD</div>
-                <div>
-                  <div class="autor__nombre"><span>@london_derby</span></div>
-                  <small>Hace 28 min</small>
-                </div>
-              </div>
-              <p>«El ambiente en las gradas fue espectacular. Mención especial al aforo completo y la rapidez de acceso al estadio con el nuevo sistema de molinetes digitales.»</p>
-            </div>
-            <div class="comentario__pie">
-              <button class="btn-voto" type="button" data-votos="42" aria-pressed="false"><i class="ri-thumb-up-line"></i>89 votos</button>
-            </div>
-          </article>
-
-          <article class="comentario">
-            <div>
-              <div class="autor">
-                <div class="avatar">MA</div>
-                <div>
-                  <div class="autor__nombre"><span>@midfield_anchor</span></div>
-                  <small>Hace 45 min</small>
-                </div>
-              </div>
-              <p>«La distribución de pases progresivos en el último tercio aumentó un 24% respecto al partido previo. El juego interior del pivote generó ventajas constantes.»</p>
-            </div>
-            <div class="comentario__pie">
-              <button class="btn-voto" type="button" data-votos="42" aria-pressed="false"><i class="ri-thumb-up-line"></i>61 votos</button>
-            </div>
-          </article>
-        </div>
-      </section>
+        <div class="muro" id="muro-comentarios"></div>
+    </section>
 
           <!-- banner publicitario -->
       

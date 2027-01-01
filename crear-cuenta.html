@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <script defer src="js/index.js"></script>
+    <script defer src="js/demo.js"></script>
 </head>
 
 <body>
@@ -47,7 +48,9 @@
         <li><a href="historia.html">Historia</a></li>
         <li><a href="titulos.html">Títulos</a></li>
         <li><a href="jugadores.html">Jugadores</a></li>
-        <li><a href="crear-cuenta.html" data-path="crear-cuenta" aria-current="page">Crear Cuenta</a></li>
+        <li><a href="crear-cuenta.html" aria-current="page" data-path="crear-cuenta">Crear Cuenta</a></li>
+        <li id="menu-perfil" hidden><span id="nombre-perfil"></span></li>
+        <li id="menu-salir" hidden><button type="button" id="cerrar-sesion">Cerrar sesión</button></li>
       </ul>
     </div>
 
@@ -75,54 +78,45 @@
         </div>
       </div>
 
+      <!-- crear cuenta -->
+
       <section class="cuenta-grid">
         <div class="tarjeta tarjeta--amplia">
-          <h1 class="celeste titulo">DATOS DE AFICIONADO</h1>
+          <span class="celeste titulo">DATOS DE AFICIONADO</span>
           <h2 class="h-seccion">Tu Perfil Citizen</h2>
 
-          <form class="formulario" novalidate>
+          <form class="formulario" id="form-cuenta">
             <div class="campos campos--2">
-
               <div class="campo">
-                <label for="signup-name">Nombre completo</label>
-                <input name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required>
+               <label for="signup-name">Nombre completo</label>
+                <input
+                  id="signup-name"
+                  name="nombre"
+                  type="text"
+                  required>
               </div>
-
               <div class="campo">
                 <label for="signup-username">Nombre de usuario</label>
-                <input name="usuario" type="text" placeholder="ej. citizen_93" autocomplete="username" required>
+                <input
+                  id="signup-username"
+                  name="usuario"
+                  type="text"
+                  required>
               </div>
             </div>
 
             <div class="campo">
-              <label for="signup-email">Correo electrónico</label>
-              <input name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
-            </div>
-
-            <div class="campos campos--2">
-              <div class="campo">
-                <label for="signup-password">Contraseña</label>
-                <input name="clave" type="password" placeholder="Mínimo 6 caracteres" minlength="6" autocomplete="new-password" required>
-              </div>
-              <div class="campo">
-                <label for="signup-kit">Equipación favorita</label>
-                <select name="equipacion">
-                  <option value="Local">Local 2026/27 (Sky Blue)</option>
-                  <option value="Visitante">Visitante 2026/27</option>
-                  <option value="Tercera">Tercera 2026/27</option>
+              <label for="signup-kit">Equipación favorita</label>
+                <select id="signup-kit" name="equipacion">
+                  <option value="Local">Local (Sky Blue)</option>
+                  <option value="Alterna">Alterna</option>
+                  <option value="Tercera">Tercera</option>
                 </select>
-              </div>
             </div>
-            
-            <button class="boton boton--ancho" type="submit"><span>Crear Cuenta Citizen</span><i class="ri-arrow-right-line"></i></button>
-          </form>
 
-          <div class="exito hidden" role="status" tabindex="-1">
-            <div>
-              <span><i class="ri-checkbox-circle-line icono"></i>Cuenta creada correctamente.</span>
-            </div>
-            <a href="index.html">Ir al Inicio</a>
-          </div>
+            <button class="boton boton--ancho" type="submit">Crear perfil</button>
+            <p id="estado-cuenta" role="status"></p>
+          </form>
         </div>
 
         <div class="ventajas line">
@@ -134,10 +128,12 @@
                 <span class="celeste"><i class="ri-heart-line icono"></i></span>
                 <div><strong>Vota por tus equipaciones</strong><span>Da like a los uniformes Local, Visitante y Tercera desde tu cuenta.</span></div>
               </li>
+
               <li>
                 <span class="celeste"><i class="ri-discuss-line icono"></i></span>
                 <div><strong>Participa en la Aficion Digital</strong><span>Publica tus comentarios sobre partidos, táctica y plantilla en tiempo real.</span></div>
               </li>
+              
               <li>
                 <span class="celeste"><i class="ri-building-2-line icono"></i></span>
                 <div><strong>Portal unificado</strong><span>Acceso directo a historia, palmarés y ficha de jugadores desde cualquier dispositivo.</span></div>
