@@ -425,6 +425,10 @@ h1, h2, h3, h4, p {
   display: none !important;
 }
 
+.aviso.hidden {
+  display: none;
+}
+
 #cerrar-sesion {
   display: flex;
   align-items: center;
@@ -826,7 +830,7 @@ h1.titulo {
   margin: var(--size-md) 0 0 0;
   background: rgba(15, 23, 42, 0.55);
   backdrop-filter: blur(var(--size-xs));
-  -webkit-backdrop-filter: blur((var(--size-xs)));
+  -webkit-backdrop-filter: blur(var(--size-xs));
 }
 
 .kit-selector button {
@@ -891,11 +895,6 @@ h1.titulo {
   box-shadow: 0 0 var(--size-xs) var(--celeste);
 }
 
-.btn-voto[aria-pressed="true"] {
-  background: var(--card);
-  color: var(--primario);
-}
-
 .aviso {
   display: flex; 
   flex-wrap: wrap; 
@@ -941,7 +940,7 @@ h1.titulo {
 .kit-diapositiva svg { 
   width: 100%; 
   height: 100%; 
-  filter: drop-shadow(var(--size-s)) (var(--size-md)) (var(--card)); 
+  filter: drop-shadow(0 var(--size-s) var(--size-md) var(--card));
 }
 
 .kit-diapositiva--vacia {
@@ -954,7 +953,7 @@ h1.titulo {
   justify-content: center;
   gap: var(--size-xs);
   text-align: center;
-  border: var(--very-small) dashed (var(--secundario)); 
+  border: var(--very-small) dashed var(--secundario);
   border-radius: var(--radio-small);
   color: var(--texto-suave);
 }
@@ -1238,9 +1237,10 @@ textarea:focus, input:focus, select:focus {
   color: var(--celeste);
 }
 
-.btn-voto[aria-pressed="true"] { 
-  color: var(--celeste); 
+.btn-voto[aria-pressed="true"] {
   font-weight: 600; 
+  background: var(--card);
+  color: var(--primario);
 }
 
 /* ========== banner ========== */

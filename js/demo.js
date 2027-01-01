@@ -219,6 +219,14 @@ function obtenerKitActual() {
     )?.dataset.kit
 }
 
+if (AVISO_LIKE) {
+    AVISO_LIKE.classList.add('hidden')
+}
+
+if (AVISO_LIKE) {
+    AVISO_LIKE.classList.remove('hidden')
+}
+
 function obtenerLikes() {
     return JSON.parse(
         localStorage.getItem('citizen-likes') || '{}'
